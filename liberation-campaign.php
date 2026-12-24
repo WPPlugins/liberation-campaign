@@ -3,7 +3,7 @@
  * Plugin Name:       Liberation Campaign
  * Plugin URI:        https://liberationtek.com/email-marketing-platform/
  * Description:       Connects your site to Liberation Campaign: sends your site's emails (WooCommerce orders, password resets, contact forms) through your Campaign account and adds signup forms and a checkout opt-in for your mailing lists.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Liberation Technology Services
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LIBCAMP_VERSION', '1.0.0' );
+define( 'LIBCAMP_VERSION', '1.0.1' );
 define( 'LIBCAMP_FILE', __FILE__ );
 define( 'LIBCAMP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LIBCAMP_URL', plugin_dir_url( __FILE__ ) );

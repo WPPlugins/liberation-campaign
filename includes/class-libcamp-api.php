@@ -108,7 +108,15 @@ class LibCamp_Api {
 	 */
 	public static function send_transactional( $email ) {
 		$email['send_at'] = gmdate( 'Y-m-d H:i:s' );
-		$email            = array_filter(
+
+		// The API expects the HTML body and the plain-text version base64-encoded.
+		foreach ( array( 'body', 'plain_text' ) as $field ) {
+			if ( isset( $email[ $field ] ) && '' !== $email[ $field ] ) {
+				$email[ $field ] = base64_encode( (string) $email[ $field ] ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode -- Required by the Campaign API.
+			}
+		}
+
+		$email = array_filter(
 			$email,
 			function ( $value ) {
 				return '' !== $value && null !== $value && array() !== $value;
