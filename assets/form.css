@@ -1,0 +1,9 @@
+.libcamp-form-wrap { max-width: 32rem; }
+.libcamp-form .libcamp-field { margin: 0 0 0.75em; }
+.libcamp-form label { display: block; margin-bottom: 0.25em; font-weight: 600; }
+.libcamp-form input[type="email"],
+.libcamp-form input[type="text"] { width: 100%; box-sizing: border-box; padding: 0.5em 0.6em; }
+.libcamp-form .libcamp-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.libcamp-message { padding: 0.6em 0.8em; border-left: 4px solid; }
+.libcamp-success { border-color: #2e7d32; background: #edf7ed; }
+.libcamp-error { border-color: #b3261e; background: #fdeceb; }

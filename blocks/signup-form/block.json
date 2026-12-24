@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liberation-campaign/signup-form",
+	"version": "1.0.0",
+	"title": "Liberation Campaign Signup Form",
+	"category": "widgets",
+	"icon": "email-alt",
+	"description": "A newsletter signup form that adds people to one of your Liberation Campaign lists.",
+	"keywords": [ "newsletter", "subscribe", "email", "signup" ],
+	"textdomain": "liberation-campaign",
+	"attributes": {
+		"list": { "type": "string", "default": "" },
+		"title": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "" },
+		"showName": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js",
+	"style": "file:../../assets/form.css"
+}
